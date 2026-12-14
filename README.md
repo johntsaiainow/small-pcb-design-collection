@@ -11,6 +11,10 @@ This repository contains several PCB designs created with KiCad, along with OSH 
 | Power Supply | [KiCad PCB](Power%20Supply/PowerSupply.kicad_pcb) | [OSH Park PDF](Power%20Supply/DS-PowerSupply.kicad_pcb.pdf) |
 | DRINKSTATION Serial Adapter PCB 1.0 | [Gerber ZIP](Serial%20Adapter%20PCB/DRINKSTATION%20Serial%20Adapter%20PCB%201.0.zip) | [OSH Park PDF](Serial%20Adapter%20PCB/OSH%20Park%20~%20DRINKSTATION%20Serial%20Adapter%20PCB%201.0.pdf) |
 
+## Hardware Photos
+
+[Controller board and PCB layout (original PNG)](photos/controller-board-and-pcb-layout.png)
+
 ## Opening the Designs
 
 Open the corresponding `.kicad_pcb` file in KiCad. The designs are currently provided as standalone PCB layout files. To edit schematics or regenerate complete manufacturing data, first check whether the corresponding schematics, project files, and libraries are available.
