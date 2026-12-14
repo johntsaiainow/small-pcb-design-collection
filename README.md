@@ -13,7 +13,7 @@ This repository contains several PCB designs created with KiCad, along with OSH 
 
 ## Hardware Photos
 
-[Controller board and PCB layout (original PNG)](photos/controller-board-and-pcb-layout.png)
+[![Controller board and PCB layout](photos/controller-board-and-pcb-layout.png)](photos/controller-board-and-pcb-layout.png)
 
 ## Opening the Designs
 
